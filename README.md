@@ -1,56 +1,50 @@
+# Data Structures & Algorithms in Python
 
-# DSA in Python
+A practical learning repository for strengthening algorithmic thinking, Python programming and technical interview preparation.
 
-## Overview
-This repository contains implementations of **Data Structures and Algorithms (DSA)** using Python.  
-It is designed as a learning-oriented collection covering fundamental data structures, sorting algorithms, and problem-solving implementations.
+## Topics
 
-## Project Structure
+| Area | Implementations documented |
+|---|---|
+| Sorting | Bubble, selection, insertion, merge and quick sort |
+| Linked lists | Singly and doubly linked lists |
+| Hash tables | Core hash table operations |
+| Heaps | Insert, remove and sink-down operations |
+| Graphs | Vertices and edges |
+| Queues | Queue operations |
+| Recursion | Factorial example |
 
+## Repository organization
+
+```text
+Basic_sorts/
+LinkedList/
+DoublyLinkedList/
+HASHTABLE/
+HEAP/
+Graphs/
+classes/
+queue/
+Factorial.py
+program.ipynb
 ```
-DSA IN PYTHON/
-│
-├── Basic_sorts/          # Bubble, Selection, Insertion, Merge, Quick Sort
-├── LinkedList/           # Singly Linked List implementations
-├── DoublyLinkedList/     # Doubly Linked List implementations
-├── HASHTABLE/            # Hash Table implementation
-├── HEAP/                 # Heap operations (Insert, Remove, Sink Down)
-├── Graphs/               # Graph creation, vertices, edges
-├── classes/              # Python class examples
-├── queue/                # Queue implementations
-├── Factorial.py          # Recursive factorial example
-├── helloworld.py         # Basic Python example
-└── program.ipynb         # Jupyter notebook experiments
-```
 
-## Features
-- Fundamental sorting algorithms
-- Linked List (Singly and Doubly) implementations
-- Hash Table operations
-- Heap data structure operations
-- Graph data structure basics
-- Beginner-friendly Python examples
-
-## Requirements
-- Python 3.x
-
-## How to Run
-Clone the repository and run any file:
+## Getting started
 
 ```bash
-python filename.py
+git clone https://github.com/Sithu0077/DSA_LEARNING.git
+cd DSA_LEARNING
+python Factorial.py
 ```
 
-Example:
-```bash
-python Basic_sorts/bubble_sort.py
-```
+Requires Python 3. Individual examples can be explored independently.
 
-## Learning Purpose
-This repository is intended for:
-- Students learning **Data Structures and Algorithms**
-- Coding interview preparation
-- Understanding Python implementations of core concepts
+## Learning goals
 
-## Author
-Created as part of DSA learning practice.
+Understand implementation tradeoffs, reason about time and space complexity, and practice explaining solutions clearly. This is an evolving learning collection rather than a production library.
+
+## Roadmap
+
+Add complexity notes, edge-case tests, graph traversal examples and dynamic programming exercises.
+
+[Author profile](https://github.com/Sithu0077)
